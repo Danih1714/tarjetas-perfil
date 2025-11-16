@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página con tarjetas de perfil de desarrolladores">
+    <title>Tarjetas de Perfil - Desarrolladores</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Contenedor principal -->
+    <main class="container">
+        <header class="header">
+            <h1>Equipo de Desarrollo</h1>
+            <p class="subtitle">Conoce a nuestro equipo de profesionales</p>
+        </header>
+
+        <!-- Contenedor de tarjetas usando Flexbox -->
+        <section class="cards-container" role="region" aria-label="Tarjetas de perfil del equipo">
+            
+            <!-- Tarjeta 1: Compañero 1 -->
+            <article class="card" role="article" aria-label="Tarjeta de perfil de José Daniel Tabata Cuarez">
+                <div class="card-image-wrapper">
+                    <img 
+                        src="assets/1.jpg" 
+                        alt="Foto de perfil de José Daniel Tabata Cuarez" 
+                        class="card-image"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="card-content">
+                    <h2 class="card-name">José Daniel Tabata Cuarez</h2>
+                    <p class="card-description">
+                        Desarrollador dedicado y fit que encuentra equilibrio entre código limpio y vida saludable. 
+                        Con conocimientos sólidos en tecnologías frontend modernas y frameworks de desarrollo. 
+                        Apasionado por construir aplicaciones modernas y mantenerse al día con las últimas tendencias tecnológicas.
+                    </p>
+                    <button class="card-button" aria-label="Ver más información sobre José Daniel Tabata Cuarez">
+                        Ver más
+                    </button>
+                </div>
+            </article>
+
+            <!-- Tarjeta 2: Estudiante (Centro) -->
+            <article class="card" role="article" aria-label="Tarjeta de perfil de Daniel Hernández Mancilla">
+                <div class="card-image-wrapper">
+                    <img 
+                        src="assets/0.jpg" 
+                        alt="Foto de perfil de Daniel Hernández Mancilla" 
+                        class="card-image card-image-profile"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="card-content">
+                    <h2 class="card-name">Daniel Hernández Mancilla</h2>
+                    <p class="card-description">
+                        Desarrollador apasionado por tirar código, dedicando más tiempo y esfuerzo al aprendizaje continuo. 
+                        Experiencia sólida en tecnologías modernas, siempre buscando perfeccionar habilidades. Cuando no está programando, disfruta explorando mundos en videojuegos.
+                    </p>
+                    <button class="card-button" aria-label="Ver más información sobre Daniel Hernández Mancilla">
+                        Ver más
+                    </button>
+                </div>
+            </article>
+
+            <!-- Tarjeta 3: Compañero 2 -->
+            <article class="card" role="article" aria-label="Tarjeta de perfil de Gael Ramses Escobedo Huerta">
+                <div class="card-image-wrapper">
+                    <img 
+                        src="assets/2.jpg" 
+                        alt="Foto de perfil de Gael Ramses Escobedo Huerta" 
+                        class="card-image"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="card-content">
+                    <h2 class="card-name">Gael Ramses Escobedo Huerta</h2>
+                    <p class="card-description">
+                        Desarrollador apasionado por el código y las motos, encontrando la misma adrenalina en ambos mundos. 
+                        Con experiencia en desarrollo full-stack, bases de datos y arquitectura de software. 
+                        Especializado en soluciones que combinan velocidad, eficiencia y diseño impecable.
+                    </p>
+                    <button class="card-button" aria-label="Ver más información sobre Gael Ramses Escobedo Huerta">
+                        Ver más
+                    </button>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <p>&copy; 2024 Equipo de Desarrollo. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
+
